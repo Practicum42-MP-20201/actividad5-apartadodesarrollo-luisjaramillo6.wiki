@@ -28,4 +28,4 @@ En el Anexo 2 se puede identificar las principales actividades de la organizaci�
 
 ## 3.3.3 Documento de visión
 
-Un documento de visión permite definir de manera clara el alcance y objetivo de un proyecto o producto, toma en cuenta aspectos como la posición del producto, da a conocer los afectados e involucrados, los usuarios que intervendrán en el nuevo sistema y las necesidades que estos presentan, y el resumen del producto que relaciona perspectiva, beneficios y características; todos esto se pueden analizar a mayor detalle en el Anexo 3.
+Un documento de visión permite definir de manera clara el alcance y objetivo de un proyecto o producto, toma en cuenta aspectos como la posición del producto, da a conocer los afectados e involucrados, los usuarios que intervendrán en el nuevo sistema y las necesidades que estos presentan, y el resumen del producto que relaciona perspectiva, beneficios y características.
